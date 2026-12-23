@@ -5,7 +5,7 @@ Zuletzt bearbeitet: 23.12.2026
 - App mit 24 Lektionen (6 Bereiche), Quiz (33 Fragen), Einschätzung nach den 6 Modulen, Pflegetagebuch, 7 Checklisten, 2 Musterbriefe, Geld-Übersicht mit Rechner, Hilfe & Quellen
 - Getestet: Handygröße (360/390 px), Überlappungen in allen Zeichnungen, Rechenregeln, alle Werkzeuge, Druck als PDF, Offline-Betrieb, PC-Ansicht
 - Als Artefakt angelegt (privat)
-- Hochgeladen in das Repo „pflege“ (23.12.2026)
+- Online auf https://pflege.kompassapps.de, alle Dateien geprüft (23.12.2026)
 
 ## Entschieden (mit Grund)
 - Regeln für 2026 UND 2027: Das Pflegeneuordnungsgesetz (Bundestag 11.12.2026, Bundesrat 18.12.2026) ändert ab 1.1.2027 viel
@@ -13,7 +13,7 @@ Zuletzt bearbeitet: 23.12.2026
 - Die Startseite wechselt am 1.1.2027 von selbst den Hinweis
 
 ## Offen / als Nächstes
-1. GitHub Pages und HTTPS einschalten, Seite prüfen
+1. In GitHub unter Settings → Pages prüfen, ob „Enforce HTTPS“ angekreuzt ist
 2. Kachel auf start.kompassapps.de ergänzen (falls gewünscht)
 3. Prüfen, ob das Gesetz im Bundesgesetzblatt steht; dann Lektion 13 (Tipp) und STAND_DATUM anpassen
 4. Impressum klären (die Kompass-Startseite hat auch keins)
