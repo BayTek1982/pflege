@@ -424,7 +424,7 @@ function start(d){
   let g=null;try{g=JSON.parse(localStorage.getItem(KEY))}catch(e){speicherOk=false}
   S=pruefe(g||(d&&d.S));if(d){if(d.mod>=0&&d.mod<7)mod=d.mod;if(d.qz)qz=d.qz;if(d.bearbeite)bearbeite=d.bearbeite}
   setzeThema(S.thema);
-  $("#fussnote").innerHTML=`<span><b>Stand ${STAND_DATUM}.</b> Allgemeine Informationen, keine Rechts- oder Pflegeberatung. Verbindlich ist nur der Bescheid deiner Pflegekasse.</span><span>Deine Daten bleiben auf diesem Gerät. <a href="#hilfe">Hilfe & Quellen</a>${ARTEFAKT?"":' · <a href="https://start.kompassapps.de/">Alle Kompass-Apps</a>'}</span>`;
+  $("#fussnote").innerHTML=`<span><b>Stand ${STAND_DATUM}.</b> Allgemeine Informationen, keine Rechts- oder Pflegeberatung. Verbindlich ist nur der Bescheid deiner Pflegekasse.</span><span>Deine Daten bleiben auf diesem Gerät. <a href="#hilfe">Hilfe & Quellen</a>${ARTEFAKT?"":' · <a href="https://start.kompassapps.de/datenschutz/">Datenschutz</a> · <a href="https://start.kompassapps.de/">Alle Kompass-Apps</a>'}</span>`;
   addEventListener("hashchange",()=>{$("#meldung").innerHTML="";if(location.hash!=="#tagebuch"&&bearbeite){bearbeite=null;S.entwurf=null}zeichne()});zeichne()}
 const hot=window.claude&&window.claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({S,mod,qz,bearbeite}));

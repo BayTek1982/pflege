@@ -16,7 +16,7 @@ Zuletzt bearbeitet: 23.12.2026
 1. In GitHub unter Settings → Pages prüfen, ob „Enforce HTTPS“ angekreuzt ist
 2. Kachel auf start.kompassapps.de ergänzen (falls gewünscht)
 3. Prüfen, ob das Gesetz im Bundesgesetzblatt steht; dann Lektion 13 (Tipp) und STAND_DATUM anpassen
-4. Impressum klären (die Kompass-Startseite hat auch keins)
+4. Impressum: fehlt noch (auch auf den anderen Kompass-Seiten, soweit geprüft). Vorschlag: eine gemeinsame Seite start.kompassapps.de/impressum/. Datenschutz ist im Fuß verlinkt
 5. Shorts, Reels, Vorlese-Stimme: zurückgestellt
 
 ## Ungeprüft

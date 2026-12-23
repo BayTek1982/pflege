@@ -1,5 +1,5 @@
 /* Offline-Speicher für den Pflege-Kompass. Die Version setzt das Bau-Skript bei jeder Änderung neu. */
-const VERSION="pflege-202612231856";
+const VERSION="pflege-202612231906";
 const FILES=["./","index.html","stil.css","daten.js","app.js","manifest.json","icon.svg","icon-192.png","icon-512.png","fonts/inter.woff2","fonts/jetbrains-mono.woff2"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==VERSION).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
